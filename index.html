@@ -974,6 +974,334 @@
       .ref-featured { padding: 28px 24px; }
       .ref-featured-glyph { font-size: 140px; left: 20px; }
     }
+
+    /* ══════════════════════════════
+       ÜBER UNS
+    ══════════════════════════════ */
+    #ueber-uns {
+      background: #f9f7f5;
+      padding: 116px 24px 124px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Warm top bleed from dark Referenzen section */
+    #ueber-uns::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(to right, transparent, rgba(161,19,26,0.12), transparent);
+    }
+
+    .ueber-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative; z-index: 1;
+    }
+
+    /* ── Section header ── */
+    .ueber-label {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 5px 14px 5px 8px;
+      border-radius: 100px;
+      background: rgba(161,19,26,0.06);
+      border: 1px solid rgba(161,19,26,0.14);
+      font-size: 11.5px; font-weight: 500;
+      color: #a1131a; letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .ueber-label-dot {
+      width: 5px; height: 5px; border-radius: 50%;
+      background: #a1131a; flex-shrink: 0;
+    }
+    .ueber-h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(34px, 4vw, 54px);
+      font-weight: 700; color: #1a1a1a;
+      line-height: 1.08; letter-spacing: -0.03em;
+      margin: 20px 0 0;
+    }
+    .ueber-h2 em { font-style: italic; color: #a1131a; }
+
+    /* ── CEO Feature block ── */
+    .ceo-feature {
+      display: grid;
+      grid-template-columns: 1fr 380px;
+      gap: 48px;
+      align-items: center;
+      margin-top: 72px;
+      padding: 56px 60px;
+      background: #ffffff;
+      border: 1px solid rgba(26,26,26,0.07);
+      border-radius: 24px;
+      box-shadow:
+        0 2px 8px rgba(0,0,0,0.04),
+        0 12px 40px rgba(0,0,0,0.05);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Left red accent bar */
+    .ceo-feature::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 15%; bottom: 15%;
+      width: 3px;
+      background: linear-gradient(to bottom, transparent, #a1131a 30%, #a1131a 70%, transparent);
+      border-radius: 0 2px 2px 0;
+    }
+
+    /* Decorative background monogram */
+    .ceo-feature::after {
+      content: 'ML';
+      position: absolute;
+      bottom: -30px; right: 340px;
+      font-family: 'Playfair Display', serif;
+      font-size: 160px; font-weight: 700;
+      color: rgba(26,26,26,0.025);
+      letter-spacing: -0.05em;
+      pointer-events: none; user-select: none;
+      line-height: 1;
+    }
+
+    .ceo-quote-block { position: relative; z-index: 1; }
+
+    .ceo-opening-mark {
+      font-family: 'Playfair Display', serif;
+      font-size: 72px; line-height: 0.6;
+      color: rgba(161,19,26,0.2);
+      display: block;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+
+    .ceo-quote-text {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(20px, 2.2vw, 28px);
+      font-style: italic;
+      font-weight: 400;
+      color: #1a1a1a;
+      line-height: 1.55;
+      letter-spacing: -0.01em;
+      margin-bottom: 32px;
+    }
+
+    .ceo-attribution {
+      display: flex; align-items: center; gap: 14px;
+    }
+    .ceo-rule {
+      width: 32px; height: 2px;
+      background: #a1131a; border-radius: 2px;
+      flex-shrink: 0;
+    }
+    .ceo-attr-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 16px; font-weight: 700;
+      color: #1a1a1a; letter-spacing: -0.01em;
+    }
+    .ceo-attr-role {
+      font-size: 12.5px; color: #7a7a7a;
+      font-weight: 400; margin-top: 2px;
+    }
+
+    /* Right: CEO card */
+    .ceo-card {
+      background: #f9f7f5;
+      border: 1px solid rgba(26,26,26,0.07);
+      border-radius: 18px;
+      padding: 32px 28px;
+      text-align: center;
+      position: relative; z-index: 1;
+    }
+
+    .ceo-avatar-wrap {
+      position: relative;
+      display: inline-flex;
+      margin-bottom: 20px;
+    }
+    .ceo-avatar {
+      width: 80px; height: 80px; border-radius: 50%;
+      background: rgba(161,19,26,0.08);
+      border: 2px solid rgba(161,19,26,0.15);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 24px; font-weight: 700;
+      color: #a1131a; letter-spacing: 0.02em;
+    }
+    .ceo-badge {
+      position: absolute;
+      bottom: 2px; right: -4px;
+      width: 22px; height: 22px;
+      background: #a1131a; border-radius: 50%;
+      border: 2px solid #f9f7f5;
+      display: flex; align-items: center; justify-content: center;
+    }
+
+    .ceo-card-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px; font-weight: 700;
+      color: #1a1a1a; letter-spacing: -0.01em;
+      margin-bottom: 4px;
+    }
+    .ceo-card-role {
+      font-size: 12px; font-weight: 500;
+      letter-spacing: 0.07em; text-transform: uppercase;
+      color: #9a9a9a; margin-bottom: 20px;
+    }
+
+    .ceo-contact-row {
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .ceo-contact-link {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      font-size: 13px; font-weight: 500;
+      color: #4a4a4a; text-decoration: none;
+      padding: 9px 16px; border-radius: 8px;
+      background: #ffffff;
+      border: 1px solid rgba(26,26,26,0.1);
+      transition: color 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+    .ceo-contact-link:hover {
+      color: #a1131a; border-color: rgba(161,19,26,0.3);
+      background: rgba(161,19,26,0.03);
+    }
+    .ceo-contact-link:focus-visible { outline: 2px solid rgba(161,19,26,0.4); outline-offset: 2px; }
+
+    /* ── Team heading ── */
+    .team-heading {
+      display: flex; align-items: baseline; gap: 16px;
+      margin-top: 80px; margin-bottom: 28px;
+    }
+    .team-heading-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px; font-weight: 700;
+      color: #1a1a1a; letter-spacing: -0.02em;
+    }
+    .team-heading-line {
+      flex: 1; height: 1px;
+      background: linear-gradient(to right, rgba(26,26,26,0.1), transparent);
+    }
+    .team-count {
+      font-size: 12px; font-weight: 500;
+      color: #9a9a9a; letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    /* ── Team grid ── */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    /* ── Team card ── */
+    .team-card {
+      background: #ffffff;
+      border: 1px solid rgba(26,26,26,0.07);
+      border-radius: 16px;
+      padding: 28px 24px 24px;
+      position: relative;
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      transition:
+        transform 0.26s cubic-bezier(0.34,1.56,0.64,1),
+        border-color 0.2s ease,
+        box-shadow 0.24s ease;
+    }
+
+    /* Bottom red reveal line */
+    .team-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(to right, #a1131a, #7d0f14);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.32s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .team-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(161,19,26,0.1);
+      box-shadow:
+        0 4px 16px rgba(0,0,0,0.06),
+        0 16px 40px rgba(0,0,0,0.06);
+    }
+    .team-card:hover::after { transform: scaleX(1); }
+
+    /* Avatar */
+    .team-avatar {
+      width: 52px; height: 52px; border-radius: 50%;
+      background: rgba(161,19,26,0.08);
+      border: 1.5px solid rgba(161,19,26,0.14);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 16px; font-weight: 700;
+      color: #a1131a; letter-spacing: 0.03em;
+      margin-bottom: 16px;
+      flex-shrink: 0;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .team-card:hover .team-avatar {
+      background: rgba(161,19,26,0.13);
+      border-color: rgba(161,19,26,0.25);
+    }
+
+    /* Role badge */
+    .team-role {
+      display: inline-flex; align-items: center;
+      padding: 3px 10px;
+      border-radius: 100px;
+      background: rgba(26,26,26,0.05);
+      border: 1px solid rgba(26,26,26,0.08);
+      font-size: 10.5px; font-weight: 500;
+      color: #6a6a6a; letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      align-self: flex-start;
+    }
+
+    .team-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px; font-weight: 700;
+      color: #1a1a1a; letter-spacing: -0.01em;
+      line-height: 1.2; margin-bottom: 10px;
+    }
+
+    .team-tagline {
+      font-size: 13.5px; color: #787878;
+      line-height: 1.65; font-style: italic;
+      font-weight: 400; flex: 1;
+      margin-bottom: 18px;
+    }
+
+    /* Email link (always visible, subtle) */
+    .team-email {
+      display: flex; align-items: center; gap: 6px;
+      font-size: 12px; font-weight: 500;
+      color: #9a9a9a; text-decoration: none;
+      border-top: 1px solid rgba(26,26,26,0.07);
+      padding-top: 14px; margin-top: auto;
+      transition: color 0.18s ease;
+      word-break: break-all;
+    }
+    .team-email:hover { color: #a1131a; }
+    .team-email:focus-visible { outline: 2px solid rgba(161,19,26,0.4); outline-offset: 2px; border-radius: 2px; }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .ceo-feature { grid-template-columns: 1fr; padding: 40px 36px; }
+      .ceo-feature::after { display: none; }
+      .ceo-card { text-align: left; }
+      .ceo-contact-row { flex-direction: row; flex-wrap: wrap; }
+      .ceo-contact-link { flex: 1; min-width: 140px; justify-content: center; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      #ueber-uns { padding: 80px 24px 88px; }
+      .ceo-feature { padding: 28px 24px; gap: 32px; }
+      .team-grid { grid-template-columns: 1fr; gap: 12px; }
+      .ceo-opening-mark { font-size: 52px; }
+    }
   </style>
 </head>
 
@@ -1623,6 +1951,197 @@
 
       </div>
       <!-- /ref-grid -->
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       ÜBER UNS
+  ═══════════════════════════════════════════ -->
+  <section id="ueber-uns" aria-label="Über uns – Das Team">
+    <div class="ueber-inner">
+
+      <!-- Header -->
+      <div class="fade-up" data-delay="0">
+        <div class="ueber-label">
+          <span class="ueber-label-dot" aria-hidden="true"></span>
+          Das Team hinter FINATUR
+        </div>
+        <h2 class="ueber-h2">
+          Menschen, die dich<br /><em>wirklich weiterbringen.</em>
+        </h2>
+      </div>
+
+      <!-- ── CEO Feature ── -->
+      <div class="ceo-feature fade-up" data-delay="80">
+
+        <!-- Left: quote -->
+        <div class="ceo-quote-block">
+          <span class="ceo-opening-mark" aria-hidden="true">"</span>
+          <p class="ceo-quote-text">
+            Unser Konzept basiert darauf, dass wir dich als Berater erfolgreich machen.
+          </p>
+          <div class="ceo-attribution">
+            <div class="ceo-rule" aria-hidden="true"></div>
+            <div>
+              <div class="ceo-attr-name">Matthias Lallinger</div>
+              <div class="ceo-attr-role">Geschäftsführer & Gründer, FINATUR GmbH</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: CEO card -->
+        <div class="ceo-card">
+          <div class="ceo-avatar-wrap">
+            <div class="ceo-avatar" aria-hidden="true">ML</div>
+            <div class="ceo-badge" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 11 11" fill="none">
+                <path d="M2.5 5.5L4.5 7.5L8.5 3.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="ceo-card-name">Matthias Lallinger</div>
+          <div class="ceo-card-role">Geschäftsführer & Gründer</div>
+          <div class="ceo-contact-row">
+            <a href="tel:+4915792481150" class="ceo-contact-link">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 2.5C2 2.5 2.5 1 4 1C4 1 5.5 4 5 5C5 5 4 5.5 4.5 6.5C5 7.5 7.5 10 8.5 10.5C9.5 11 10 10 10 10C11 9.5 13 11 13 11C13 12.5 11.5 13 11.5 13C5 13 1 7 1 2.5H2Z"/>
+              </svg>
+              015792481150
+            </a>
+            <a href="mailto:matthias.lallinger@finatur.de" class="ceo-contact-link">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="1" y="3" width="12" height="9" rx="1.5"/>
+                <path d="M1 4l6 4 6-4"/>
+              </svg>
+              E-Mail schreiben
+            </a>
+          </div>
+        </div>
+
+      </div>
+      <!-- /ceo-feature -->
+
+      <!-- ── Team Grid ── -->
+      <div class="team-heading fade-up" data-delay="40">
+        <span class="team-heading-text">Unser Team</span>
+        <div class="team-heading-line" aria-hidden="true"></div>
+        <span class="team-count">9 Spezialisten</span>
+      </div>
+
+      <div class="team-grid">
+
+        <!-- Magdalena Beiler -->
+        <article class="team-card fade-up" data-delay="60">
+          <div class="team-avatar" aria-hidden="true">MB</div>
+          <span class="team-role">Versicherungen</span>
+          <h3 class="team-name">Magdalena Beiler</h3>
+          <p class="team-tagline">„Ich bin dein Ansprechpartner rund um das Thema Versicherungen."</p>
+          <a href="mailto:magdalena.beiler@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            magdalena.beiler@finatur.de
+          </a>
+        </article>
+
+        <!-- Tobias Winnerl -->
+        <article class="team-card fade-up" data-delay="120">
+          <div class="team-avatar" aria-hidden="true">TW</div>
+          <span class="team-role">Partnerbetreuung</span>
+          <h3 class="team-name">Tobias Winnerl</h3>
+          <p class="team-tagline">„Ich finde garantiert für jeden Problemfall bei der Baufinanzierung die perfekte Lösung!"</p>
+          <a href="mailto:tobias.winnerl@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            tobias.winnerl@finatur.de
+          </a>
+        </article>
+
+        <!-- Alexander Stephan -->
+        <article class="team-card fade-up" data-delay="180">
+          <div class="team-avatar" aria-hidden="true">AS</div>
+          <span class="team-role">Finanzierungsexperte</span>
+          <h3 class="team-name">Alexander Stephan</h3>
+          <p class="team-tagline">„Ich unterstütze dich bei all deinen Anliegen rund um Plattformen und kniffligen Finanzierungsangelegenheiten."</p>
+          <a href="mailto:alexander.stephan@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            alexander.stephan@finatur.de
+          </a>
+        </article>
+
+        <!-- Thomas Moissl -->
+        <article class="team-card fade-up" data-delay="60">
+          <div class="team-avatar" aria-hidden="true">TM</div>
+          <span class="team-role">Finanzierungsexperte</span>
+          <h3 class="team-name">Thomas Moissl</h3>
+          <p class="team-tagline">„Ich platziere anspruchsvolle Finanzierungen für unsere Partner erfolgreich bei Banken."</p>
+          <a href="mailto:thomas.moissl@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            thomas.moissl@finatur.de
+          </a>
+        </article>
+
+        <!-- Manuel Ebner -->
+        <article class="team-card fade-up" data-delay="120">
+          <div class="team-avatar" aria-hidden="true">ME</div>
+          <span class="team-role">Leitung Marketing</span>
+          <h3 class="team-name">Manuel Ebner</h3>
+          <p class="team-tagline">„Durch geschickte Marketing-Maßnahmen wirst du bei deiner Zielgruppe sichtbar."</p>
+          <a href="mailto:manuel.ebner@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            manuel.ebner@finatur.de
+          </a>
+        </article>
+
+        <!-- Tanja Bachmaier -->
+        <article class="team-card fade-up" data-delay="180">
+          <div class="team-avatar" aria-hidden="true">TB</div>
+          <span class="team-role">Mediengestaltung</span>
+          <h3 class="team-name">Tanja Bachmaier</h3>
+          <p class="team-tagline">„Mit meinen kreativen Ideen gestalte ich deinen perfekten Außen-Auftritt."</p>
+          <a href="mailto:tanja.bachmaier@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            tanja.bachmaier@finatur.de
+          </a>
+        </article>
+
+        <!-- Sofie Späth -->
+        <article class="team-card fade-up" data-delay="60">
+          <div class="team-avatar" aria-hidden="true">SS</div>
+          <span class="team-role">Videografie</span>
+          <h3 class="team-name">Sofie Späth</h3>
+          <p class="team-tagline">„Meine Videos setzen dich, deine Kunden und die finanzierten Objekte optimal in Szene."</p>
+          <a href="mailto:sofie.spaeth@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            sofie.spaeth@finatur.de
+          </a>
+        </article>
+
+        <!-- Werner Häfelein -->
+        <article class="team-card fade-up" data-delay="120">
+          <div class="team-avatar" aria-hidden="true">WH</div>
+          <span class="team-role">Call Center</span>
+          <h3 class="team-name">Werner Häfelein</h3>
+          <p class="team-tagline">„Ich bringe dich bei deinen Netzwerkpartnern ins Spiel."</p>
+          <a href="mailto:werner.haefelein@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            werner.haefelein@finatur.de
+          </a>
+        </article>
+
+        <!-- Ana-Maria Schweibl -->
+        <article class="team-card fade-up" data-delay="180">
+          <div class="team-avatar" aria-hidden="true">AMS</div>
+          <span class="team-role">Call Center</span>
+          <h3 class="team-name">Ana-Maria Schweibl</h3>
+          <p class="team-tagline">„Ich evaluiere, wer für dich als Netzwerk-Partner in Frage kommt."</p>
+          <a href="mailto:ana-maria.schweibl@finatur.de" class="team-email">
+            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="12" height="9" rx="1.5"/><path d="M1 4l6 4 6-4"/></svg>
+            ana-maria.schweibl@finatur.de
+          </a>
+        </article>
+
+      </div>
+      <!-- /team-grid -->
 
     </div>
   </section>
