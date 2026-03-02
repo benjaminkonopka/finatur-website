@@ -1302,6 +1302,534 @@
       .team-grid { grid-template-columns: 1fr; gap: 12px; }
       .ceo-opening-mark { font-size: 52px; }
     }
+
+    /* ═══════════════════════════════════════════
+       KONTAKT
+    ═══════════════════════════════════════════ */
+    #kontakt {
+      background: #0c0c0c;
+      padding: 120px 24px 128px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Grain texture */
+    #kontakt::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      opacity: 0.025;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Ambient red orb */
+    .kontakt-orb {
+      position: absolute;
+      width: 700px; height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(161,19,26,0.18) 0%, transparent 70%);
+      top: -200px; left: -180px;
+      pointer-events: none;
+      filter: blur(40px);
+    }
+
+    .kontakt-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ── Left column ── */
+    .kontakt-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 5px 14px 5px 8px;
+      border: 1px solid rgba(161,19,26,0.35);
+      border-radius: 100px;
+      margin-bottom: 28px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #a1131a;
+    }
+
+    .kontakt-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #a1131a;
+      box-shadow: 0 0 0 3px rgba(161,19,26,0.25);
+      animation: pulse-dot 2s ease infinite;
+      flex-shrink: 0;
+    }
+
+    .kontakt-h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(34px, 4vw, 54px);
+      font-weight: 700;
+      color: #f5f3f0;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      margin-bottom: 20px;
+    }
+
+    .kontakt-h2 em {
+      font-style: italic;
+      color: #a1131a;
+    }
+
+    .kontakt-sub {
+      font-size: 16px;
+      line-height: 1.75;
+      color: rgba(245,243,240,0.55);
+      max-width: 420px;
+      margin-bottom: 44px;
+    }
+
+    /* Contact info list */
+    .kontakt-info {
+      list-style: none;
+      padding: 0; margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .ki-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 16px 20px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 12px;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .ki-item:hover {
+      background: rgba(255,255,255,0.07);
+      border-color: rgba(161,19,26,0.3);
+    }
+
+    .ki-icon {
+      width: 36px; height: 36px;
+      background: rgba(161,19,26,0.18);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .ki-text {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .ki-label {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: rgba(245,243,240,0.38);
+    }
+
+    .ki-value {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #f5f3f0;
+      text-decoration: none;
+      line-height: 1.5;
+      transition: color 0.15s ease;
+    }
+
+    a.ki-value:hover { color: #a1131a; }
+
+    /* ── Right: Form ── */
+    .kontakt-form-wrap {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 20px;
+      padding: 44px 40px;
+      position: relative;
+    }
+
+    .form-head-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(245,243,240,0.4);
+      margin-bottom: 28px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .fg {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+
+    .fg.full {
+      grid-column: 1 / -1;
+    }
+
+    .fg label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: rgba(245,243,240,0.45);
+    }
+
+    .fg input,
+    .fg textarea {
+      background: rgba(255,255,255,0.06);
+      border: 1.5px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 12px 15px;
+      font-size: 14.5px;
+      color: #f5f3f0;
+      font-family: 'Inter', sans-serif;
+      outline: none;
+      width: 100%;
+      box-sizing: border-box;
+      transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .fg input::placeholder,
+    .fg textarea::placeholder {
+      color: rgba(245,243,240,0.25);
+    }
+
+    .fg input:focus,
+    .fg textarea:focus {
+      border-color: rgba(161,19,26,0.65);
+      background: rgba(255,255,255,0.09);
+      box-shadow: 0 0 0 3px rgba(161,19,26,0.12);
+    }
+
+    .fg textarea {
+      min-height: 116px;
+      resize: vertical;
+    }
+
+    .form-btn-submit {
+      width: 100%;
+      background: #a1131a;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 15px 24px;
+      font-size: 14.5px;
+      font-weight: 600;
+      font-family: 'Inter', sans-serif;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 4px;
+      transition: background 0.2s ease, transform 0.22s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.2s ease;
+    }
+
+    .form-btn-submit:hover {
+      background: #7d0f14;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(161,19,26,0.32);
+    }
+
+    .form-btn-submit:active {
+      transform: translateY(0);
+    }
+
+    .form-privacy-note {
+      margin-top: 14px;
+      font-size: 11.5px;
+      color: rgba(245,243,240,0.3);
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .form-privacy-note a {
+      color: rgba(245,243,240,0.5);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    /* Success state */
+    .form-success-state {
+      display: none;
+      text-align: center;
+      padding: 48px 24px;
+    }
+
+    .form-success-state.show {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .kontakt-form-wrap.sent .form-fields { display: none; }
+    .kontakt-form-wrap.sent .form-success-state { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+
+    .success-check {
+      width: 56px; height: 56px;
+      background: rgba(161,19,26,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 4px;
+    }
+
+    .success-h {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #f5f3f0;
+    }
+
+    .success-p {
+      font-size: 14px;
+      color: rgba(245,243,240,0.5);
+      line-height: 1.65;
+      max-width: 300px;
+    }
+
+    /* ── Kontakt responsive ── */
+    @media (max-width: 900px) {
+      .kontakt-inner { grid-template-columns: 1fr; gap: 48px; }
+    }
+    @media (max-width: 640px) {
+      #kontakt { padding: 80px 24px 88px; }
+      .kontakt-form-wrap { padding: 28px 22px; }
+      .form-row-2 { grid-template-columns: 1fr; }
+    }
+
+    /* ═══════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════ */
+    footer#site-footer {
+      background: #060606;
+      position: relative;
+      padding: 0 24px;
+    }
+
+    .footer-red-bar {
+      height: 2px;
+      background: linear-gradient(to right, #a1131a 0%, #7d0f14 35%, transparent 75%);
+    }
+
+    .footer-inner-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2.2fr 1fr 1fr 1.4fr;
+      gap: 40px;
+      padding: 64px 0 56px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    /* Col 1: Brand */
+    .footer-brand-col {}
+
+    .footer-logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+
+    .footer-logo-icon {
+      width: 34px; height: 34px;
+      background: #a1131a;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .footer-logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .footer-logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: #f5f3f0;
+      letter-spacing: -0.01em;
+    }
+
+    .footer-logo-sub {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(245,243,240,0.35);
+    }
+
+    .footer-tagline {
+      font-size: 14px;
+      line-height: 1.7;
+      color: rgba(245,243,240,0.45);
+      max-width: 280px;
+      margin-bottom: 24px;
+    }
+
+    .footer-address {
+      font-style: normal;
+      font-size: 13px;
+      line-height: 1.8;
+      color: rgba(245,243,240,0.35);
+    }
+
+    .footer-address a {
+      color: rgba(245,243,240,0.45);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-address a:hover {
+      color: #a1131a;
+    }
+
+    /* Nav columns */
+    .footer-nav-col {
+      padding-top: 2px;
+    }
+
+    .footer-col-head {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(245,243,240,0.38);
+      margin-bottom: 20px;
+    }
+
+    .footer-link-list {
+      list-style: none;
+      padding: 0; margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-link-list a {
+      font-size: 13.5px;
+      color: rgba(245,243,240,0.55);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-link-list a:hover {
+      color: #f5f3f0;
+    }
+
+    /* CTA col */
+    .footer-cta-col {
+      padding-top: 2px;
+    }
+
+    .footer-cta-body {
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: rgba(245,243,240,0.45);
+      margin-bottom: 20px;
+    }
+
+    .footer-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 11px 20px;
+      background: rgba(161,19,26,0.15);
+      border: 1px solid rgba(161,19,26,0.35);
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #a1131a;
+      text-decoration: none;
+      letter-spacing: 0.01em;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s cubic-bezier(0.34,1.56,0.64,1);
+    }
+
+    .footer-cta-btn:hover {
+      background: rgba(161,19,26,0.25);
+      border-color: rgba(161,19,26,0.6);
+      color: #d43a43;
+      transform: translateY(-1px);
+    }
+
+    /* Bottom bar */
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 0 24px;
+      gap: 16px;
+    }
+
+    .footer-copy {
+      font-size: 12.5px;
+      color: rgba(245,243,240,0.25);
+    }
+
+    .footer-legal-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-legal-links a {
+      font-size: 12.5px;
+      color: rgba(245,243,240,0.3);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .footer-legal-links a:hover {
+      color: rgba(245,243,240,0.65);
+    }
+
+    /* Footer responsive */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+      .footer-brand-col { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 640px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; padding: 44px 0 40px; }
+      .footer-brand-col { grid-column: auto; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .footer-legal-links { flex-wrap: wrap; gap: 12px; }
+    }
   </style>
 </head>
 
@@ -1333,6 +1861,7 @@
         <a href="#services"    class="nav-link">Services</a>
         <a href="#referenzen"  class="nav-link">Referenzen</a>
         <a href="#ueber-uns"   class="nav-link">Über uns</a>
+        <a href="#kontakt"     class="nav-link">Kontakt</a>
       </nav>
 
       <!-- CTA + Hamburger -->
@@ -1355,6 +1884,7 @@
       <a href="#services"    class="mob-link">Services</a>
       <a href="#referenzen"  class="mob-link">Referenzen</a>
       <a href="#ueber-uns"   class="mob-link">Über uns</a>
+      <a href="#kontakt"     class="mob-link">Kontakt</a>
       <div style="padding-top:14px;">
         <a href="#kontakt" class="btn-primary" style="width:100%; justify-content:center;">
           Kontakt aufnehmen
@@ -2148,6 +2678,233 @@
 
 
   <!-- ═══════════════════════════════════════════
+       KONTAKT
+  ═══════════════════════════════════════════ -->
+  <section id="kontakt" aria-label="Kontakt aufnehmen">
+
+    <div class="kontakt-orb" aria-hidden="true"></div>
+
+    <div class="kontakt-inner">
+
+      <!-- LEFT: Info -->
+      <div class="kontakt-left fade-up" data-delay="0">
+
+        <div class="kontakt-label">
+          <span class="kontakt-dot" aria-hidden="true"></span>
+          Partnerschaft anfragen
+        </div>
+
+        <h2 class="kontakt-h2">
+          Bereit für deinen<br /><em>nächsten Schritt?</em>
+        </h2>
+
+        <p class="kontakt-sub">
+          Kein Risiko. Keine Fixkosten. Nur ein Gespräch über das, was für dich möglich ist — als Teil des FINATUR-Netzwerks.
+        </p>
+
+        <ul class="kontakt-info" aria-label="Kontaktdaten">
+
+          <li class="ki-item">
+            <div class="ki-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M2 3.5C2 2.67 2.67 2 3.5 2h1.93a.5.5 0 0 1 .47.33l.9 2.5a.5.5 0 0 1-.11.52L5.5 6.5c.92 1.77 2.23 3.08 4 4l1.15-1.19a.5.5 0 0 1 .52-.11l2.5.9a.5.5 0 0 1 .33.47V12.5c0 .83-.67 1.5-1.5 1.5C6.09 14 2 9.91 2 3.5Z" stroke="#a1131a" stroke-width="1.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="ki-text">
+              <span class="ki-label">Telefon</span>
+              <a class="ki-value" href="tel:+4915792481150">0157 924 811 50</a>
+            </div>
+          </li>
+
+          <li class="ki-item">
+            <div class="ki-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <rect x="2" y="3.5" width="12" height="9" rx="1.5" stroke="#a1131a" stroke-width="1.5"/>
+                <path d="M2 5.5l6 4 6-4" stroke="#a1131a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="ki-text">
+              <span class="ki-label">E-Mail</span>
+              <a class="ki-value" href="mailto:info@finatur.de">info@finatur.de</a>
+            </div>
+          </li>
+
+          <li class="ki-item">
+            <div class="ki-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M8 1.5C5.52 1.5 3.5 3.52 3.5 6c0 3.75 4.5 8.5 4.5 8.5S12.5 9.75 12.5 6c0-2.48-2.02-4.5-4.5-4.5Z" stroke="#a1131a" stroke-width="1.5"/>
+                <circle cx="8" cy="6" r="1.5" stroke="#a1131a" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="ki-text">
+              <span class="ki-label">Adresse</span>
+              <span class="ki-value">Michael-Fischer-Platz 16<br />94469 Deggendorf</span>
+            </div>
+          </li>
+
+        </ul>
+
+      </div>
+      <!-- /kontakt-left -->
+
+      <!-- RIGHT: Form -->
+      <div class="kontakt-form-wrap fade-up" data-delay="80" id="kontakt-form-wrap">
+
+        <!-- Form fields -->
+        <div class="form-fields">
+
+          <p class="form-head-label">Kontaktformular</p>
+
+          <form id="kontakt-form" novalidate>
+
+            <div class="form-row-2">
+              <div class="fg">
+                <label for="f-name">Name *</label>
+                <input type="text" id="f-name" name="name" placeholder="Max Mustermann" required autocomplete="name" />
+              </div>
+              <div class="fg">
+                <label for="f-email">E-Mail *</label>
+                <input type="email" id="f-email" name="email" placeholder="max@beratung.de" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="fg">
+              <label for="f-tel">Telefon</label>
+              <input type="tel" id="f-tel" name="tel" placeholder="0800 000 0000" autocomplete="tel" />
+            </div>
+
+            <div class="fg">
+              <label for="f-msg">Deine Nachricht *</label>
+              <textarea id="f-msg" name="message" placeholder="Ich interessiere mich für eine Kooperation mit FINATUR …" required></textarea>
+            </div>
+
+            <button type="submit" class="form-btn-submit">
+              Nachricht senden
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path d="M2 7h10M10 4l3 3-3 3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <p class="form-privacy-note">
+              Mit dem Absenden stimmst du der Verarbeitung deiner Daten gemäß unserer
+              <a href="#">Datenschutzerklärung</a> zu.
+            </p>
+
+          </form>
+
+        </div>
+        <!-- /form-fields -->
+
+        <!-- Success state (shown after submit) -->
+        <div class="form-success-state" id="form-success" aria-live="polite">
+          <div class="success-check" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+              <path d="M4.5 11l4.5 4.5 9-9" stroke="#a1131a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p class="success-h">Vielen Dank!</p>
+          <p class="success-p">Deine Nachricht ist bei uns eingegangen. Wir melden uns innerhalb von 1–2 Werktagen bei dir.</p>
+        </div>
+        <!-- /form-success-state -->
+
+      </div>
+      <!-- /kontakt-form-wrap -->
+
+    </div>
+    <!-- /kontakt-inner -->
+
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer id="site-footer">
+
+    <div class="footer-red-bar" aria-hidden="true"></div>
+
+    <div class="footer-inner-wrap">
+
+      <div class="footer-grid">
+
+        <!-- Col 1: Brand & Address -->
+        <div class="footer-brand-col">
+          <a href="/" class="footer-logo-wrap" aria-label="FINATUR – Startseite">
+            <div class="footer-logo-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 18 18" fill="none">
+                <path d="M4 3H14M4 9H11M4 15V3" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="footer-logo-text">
+              <span class="footer-logo-name">FINATUR</span>
+              <span class="footer-logo-sub">Baufinanzierungspool</span>
+            </div>
+          </a>
+          <p class="footer-tagline">Ihr unabhängiger Baufinanzierungspool. Eine Anbindung — alle Plattformen, bestmögliche Konditionen.</p>
+          <address class="footer-address">
+            Michael-Fischer-Platz 16<br />
+            94469 Deggendorf<br />
+            <a href="tel:+4915792481150">0157 924 811 50</a><br />
+            <a href="mailto:info@finatur.de">info@finatur.de</a>
+          </address>
+        </div>
+
+        <!-- Col 2: Leistungen -->
+        <nav class="footer-nav-col" aria-label="Leistungen">
+          <h4 class="footer-col-head">Leistungen</h4>
+          <ul class="footer-link-list">
+            <li><a href="#leistungen">Pooling</a></li>
+            <li><a href="#leistungen">Partnerbereich &amp; CRM</a></li>
+            <li><a href="#leistungen">Netzwerk &amp; Austausch</a></li>
+            <li><a href="#leistungen">Vertriebsunterstützung</a></li>
+            <li><a href="#leistungen">Versicherungen</a></li>
+            <li><a href="#leistungen">Marketing &amp; Video</a></li>
+          </ul>
+        </nav>
+
+        <!-- Col 3: Unternehmen -->
+        <nav class="footer-nav-col" aria-label="Unternehmen">
+          <h4 class="footer-col-head">Unternehmen</h4>
+          <ul class="footer-link-list">
+            <li><a href="#ueber-uns">Über uns</a></li>
+            <li><a href="#referenzen">Referenzen</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+            <li><a href="#">Karriere</a></li>
+          </ul>
+        </nav>
+
+        <!-- Col 4: Partner CTA -->
+        <div class="footer-cta-col">
+          <h4 class="footer-col-head">Partner werden</h4>
+          <p class="footer-cta-body">Jetzt Teil des FINATUR-Netzwerks werden und von exklusiven Konditionen profitieren — ohne Fixkosten.</p>
+          <a href="#kontakt" class="footer-cta-btn">
+            Partnerschaft anfragen
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M2 6h8M8 3.5l2.5 2.5L8 8.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+      <!-- /footer-grid -->
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 FINATUR GmbH · Alle Rechte vorbehalten</span>
+        <nav class="footer-legal-links" aria-label="Rechtliches">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+          <a href="#">AGB</a>
+        </nav>
+      </div>
+
+    </div>
+    <!-- /footer-inner-wrap -->
+
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════════
        SCRIPTS
   ═══════════════════════════════════════════ -->
   <script>
@@ -2187,6 +2944,20 @@
       });
     }, { threshold: 0.08 });
     fadeEls.forEach(el => io.observe(el));
+
+    // ── Contact form submit ──
+    const kontaktForm = document.getElementById('kontakt-form');
+    const kontaktWrap = document.getElementById('kontakt-form-wrap');
+    if (kontaktForm) {
+      kontaktForm.addEventListener('submit', e => {
+        e.preventDefault();
+        const name  = document.getElementById('f-name').value.trim();
+        const email = document.getElementById('f-email').value.trim();
+        const msg   = document.getElementById('f-msg').value.trim();
+        if (!name || !email || !msg) return;
+        kontaktWrap.classList.add('sent');
+      });
+    }
   </script>
 
 </body>
