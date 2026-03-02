@@ -52,3 +52,35 @@
 - Do not stop after one screenshot pass
 - Do not use `transition-all`
 - Do not use default Tailwind blue/indigo as primary color
+
+## Project Context
+- **Website:** finatur.de (Finanzberatung & Vorsorge)
+- **Core Branding:** Das prägnante **Finatur-Rot** ist heilig.
+- **Goal:** Redesign der bestehenden Inhalte in ein modernes, hochwertiges "Premium-Finanz"-Layout (Modern Corporate).
+
+## Brand Assets & Colors
+- **Primary Red:** `#a1131a` (Hauptfarbe für Branding & CTAs)
+- **Deep Red:** `#7d0f14` (Hover-States & Akzente)
+- **Dark Text:** `#1a1a1a` (Statt reinem Schwarz für Headlines)
+- **Soft Background:** `#f4f4f4` (Für Sektionen)
+
+## Tailwind Configuration (Required)
+```javascript
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        finatur: {
+          red: '#a1131a',
+          redDark: '#7d0f14',
+          dark: '#1a1a1a',
+          light: '#f4f4f4',
+        }
+      },
+      fontFamily: {
+        display: ['"Playfair Display"', 'serif'],
+        sans: ['"Inter"', 'sans-serif'],
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Dev dependencies (Puppeteer ~300 MB)
+node_modules/
+
+# Dev-only screenshot artifacts
+temporary screenshots/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
